@@ -152,10 +152,10 @@ Full-stack app with an Angular front end and SpringBoot/PostgreSQL backend, depl
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shivamyadav37&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=shivamyadav37&show_icons=true&theme=radical&include_all_commits=true"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamyadav37&layout=compact&langs_count=8&theme=radical"/>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=shivamyadav37&theme=radical)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=shivamyadav37&theme=radical)](https://git.io/streak-stats)
 
 [![Shivam's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=shivamyadav37&theme=react-dark&bg_color=20232a&hide_border=true)](https://github.com/shivamyadav37/github-readme-activity-graph)
 
