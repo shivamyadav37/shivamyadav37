@@ -45,12 +45,16 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 Engineering & Production Impact
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=shivamyadav37&show_icons=true&theme=radical&include_all_commits=true&hide_border=true" height="150em"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamyadav37&layout=compact&langs_count=6&theme=radical&hide_border=true" height="150em"/>
+| Metric / Scope | Technology & Tools | Key Result |
+| :--- | :--- | :--- |
+| **CI/CD Throughput** | GitLab CI / GitHub Actions | 30–50 production deploys/week with zero downtime |
+| **Cloud Infrastructure** | AWS Landing Zone, EKS, Terraform | Multi-region management across 10+ accounts |
+| **Observability & Alerting** | Prometheus, Grafana, Loki | 35% reduction in MTTD & 40% lower alert noise |
+| **Security & Secrets** | Vault, Snyk, SonarQube, Fortify | Automated vulnerability gating & zero-trust secrets |
 
 </div>
 
