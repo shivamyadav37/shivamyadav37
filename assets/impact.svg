@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="135" viewBox="0 0 1000 135" font-family="Arial,sans-serif">
+<rect width="1000" height="135" rx="18" fill="#21172f"/>
+<g transform="translate(0 0)" text-anchor="middle"><text x="125" y="69" font-weight="bold" font-size="53" fill="#ffce79">30–50</text><text x="125" y="105" font-size="23" fill="#fff5f0">Deploys / week</text></g>
+<g transform="translate(250 0)" text-anchor="middle"><path stroke="#53425f" d="M0 27v81"/><text x="125" y="69" font-weight="bold" font-size="53" fill="#ff9588">10+</text><text x="125" y="105" font-size="23" fill="#fff5f0">AWS accounts</text></g>
+<g transform="translate(500 0)" text-anchor="middle"><path stroke="#53425f" d="M0 27v81"/><text x="125" y="69" font-weight="bold" font-size="53" fill="#ffc0dc">35%</text><text x="125" y="105" font-size="23" fill="#fff5f0">Lower MTTD</text></g>
+<g transform="translate(750 0)" text-anchor="middle"><path stroke="#53425f" d="M0 27v81"/><text x="125" y="69" font-weight="bold" font-size="53" fill="#d4b4ff">40%</text><text x="125" y="105" font-size="23" fill="#fff5f0">Less alert noise</text></g>
+</svg>

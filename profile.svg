@@ -1,23 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 216" width="960" height="216">
-  <defs>
-    <linearGradient id="bg"><stop stop-color="#091529"/><stop offset="1" stop-color="#123451"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#81d9ff" opacity=".25"/></pattern>
-    <g id="layer" stroke-linejoin="round" stroke-width="2">
-      <path d="M-92 0 0 44 92 0V12L0 56 -92 12Z" fill="#113951" stroke="#48a8df"/>
-      <path d="M-92 0 0-44 92 0 0 44Z" fill="#134b68" stroke="#6ddfff"/>
-      <path d="M-46-22 46 22M-46 22 46-22" stroke="#67dcff" opacity=".5"/>
-    </g>
-  </defs>
-  <rect width="960" height="216" rx="16" fill="url(#bg)"/>
-  <rect x="520" width="440" height="216" fill="url(#grid)"/>
-  <g font-family="Arial, sans-serif">
-    <text x="42" y="103" fill="#f4faff" font-size="65" font-weight="700" letter-spacing="-2">Shivam Yadav</text>
-    <text x="46" y="151" fill="#77f2d5" font-size="28">DevSecOps &amp; Site Reliability Engineer</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 285" width="1000" height="285">
+<title>Shivam Yadav • DevSecOps and Site Reliability Engineer • Pune, India</title>
+<defs>
+  <clipPath id="frame"><rect width="1000" height="285" rx="20"/></clipPath>
+  <radialGradient id="sky" cx="80%" cy="73%" r="70%">
+    <stop stop-color="#ffb65b"/><stop offset=".25" stop-color="#f85b77"/><stop offset=".55" stop-color="#71369d"/><stop offset="1" stop-color="#211535"/>
+  </radialGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff7bc"/><stop offset="1" stop-color="#ff8756"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#191329"/><stop offset="1" stop-color="#191329" stop-opacity="0"/></linearGradient>
+  <pattern id="stars" width="239" height="107" patternUnits="userSpaceOnUse">
+    <path fill="#fff" d="M16 20h2v2h-2zM82 95h1v1h-1zM179 38h2v2h-2zM137 10h1v1h-1zM210 85h1v1h-1zM63 57h1v1h-1z"/>
+  </pattern>
+  <style>@media(prefers-reduced-motion:no-preference){#meteor{animation:fly 9s infinite}@keyframes fly{0%{opacity:0;transform:translate(80px,-32px)}8%{opacity:1}20%,100%{opacity:0;transform:translate(-160px,64px)}}}</style>
+</defs>
+<g clip-path="url(#frame)">
+  <path fill="url(#sky)" d="M0 0H1000V285H0z"/>
+  <path fill="url(#stars)" opacity=".7" d="M0 0H1000V156H0z"/>
+  <path id="meteor" fill="#fff3dd" d="M612 60l90-36-87 38z"/>
+  <circle cx="801" cy="151" r="99" fill="#ffb473" opacity=".18"/>
+  <circle cx="801" cy="151" r="84" fill="url(#sun)"/>
+  <path fill="#ff9770" d="M660 139h136l-136 4zm148-22h138l-138 3zm-95 50h180v5H713zm0 14h180v7H713z"/>
+  <path fill="#ab427c" d="M370 241l211-82 40 10 54-25 92 55 37-13 32 10 116-67 48 12v144H370z"/>
+  <path fill="#643380" d="M320 270l206-67 42 4 71-30 42 17 28-5 85 38 96-51 37-5 73-52v166H320z"/>
+  <path fill="#38205d" d="M0 220l302-42 135 55 126-19 79 20 62-19 61 28 88-24 147-67v133H0z"/>
+  <path fill="url(#shade)" d="M0 0H640V285H0z"/>
+  <path fill="#171125" d="M0 246l181-13 159 21 120-9 58 8 99-17 97 29 111-32 39-28 49-6 87-26v112H0z"/>
+  <!-- Ridge-top observatory -->
+  <path fill="#171125" d="M861 215v-39h-5v-5h6a30 30 0 0 1 60 0h6v5h-5v34z"/>
+  <path stroke="#171125" stroke-width="10" d="M884 155l-28-33"/>
+  <path stroke="#ffb480" stroke-width="3" fill="none" d="M863 169q2-22 21-26m-22 32h43m-37 9v8m9-8v8m9-8v8"/>
+  <g fill="#fff8ec" font-family="Arial, sans-serif">
+    <text x="44" y="70" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="3" fill="#ffbb89">&gt;_ PUNE, INDIA</text>
+    <text x="40" y="150" font-size="74" letter-spacing="-3" font-weight="bold">Shivam Yadav<tspan fill="#ff785e">.</tspan></text>
+    <text x="45" y="199" font-size="28">DevSecOps &amp; Site Reliability Engineer</text>
   </g>
-  <g transform="translate(770 68)">
-    <path d="M-180 74H-140L-92 40M92 40 136 10H175M0 80 84 122H160" fill="none" stroke="#48caca" stroke-width="2"/>
-    <use xlink:href="#layer" y="76"/><use xlink:href="#layer" y="38"/><use xlink:href="#layer"/>
-    <g fill="#77f2d5"><circle cx="-180" cy="74" r="5"/><circle cx="175" cy="10" r="5"/><circle cx="160" cy="122" r="5"/>
-      <path d="M-30 0 0-15 30 0 0 15Z"/></g>
-  </g>
+</g>
 </svg>
