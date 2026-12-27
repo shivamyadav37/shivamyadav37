@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 216" width="960" height="216">
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#091529"/><stop offset="1" stop-color="#123451"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#81d9ff" opacity=".25"/></pattern>
+    <g id="layer" stroke-linejoin="round" stroke-width="2">
+      <path d="M-92 0 0 44 92 0V12L0 56 -92 12Z" fill="#113951" stroke="#48a8df"/>
+      <path d="M-92 0 0-44 92 0 0 44Z" fill="#134b68" stroke="#6ddfff"/>
+      <path d="M-46-22 46 22M-46 22 46-22" stroke="#67dcff" opacity=".5"/>
+    </g>
+  </defs>
+  <rect width="960" height="216" rx="16" fill="url(#bg)"/>
+  <rect x="520" width="440" height="216" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="103" fill="#f4faff" font-size="65" font-weight="700" letter-spacing="-2">Shivam Yadav</text>
+    <text x="46" y="151" fill="#77f2d5" font-size="28">DevSecOps &amp; Site Reliability Engineer</text>
+  </g>
+  <g transform="translate(770 68)">
+    <path d="M-180 74H-140L-92 40M92 40 136 10H175M0 80 84 122H160" fill="none" stroke="#48caca" stroke-width="2"/>
+    <use xlink:href="#layer" y="76"/><use xlink:href="#layer" y="38"/><use xlink:href="#layer"/>
+    <g fill="#77f2d5"><circle cx="-180" cy="74" r="5"/><circle cx="175" cy="10" r="5"/><circle cx="160" cy="122" r="5"/>
+      <path d="M-30 0 0-15 30 0 0 15Z"/></g>
+  </g>
+</svg>
