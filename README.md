@@ -5,6 +5,10 @@
   <a href="https://shivamops.space">shivamops.space</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/shivamyadav37">LinkedIn</a> &nbsp; · &nbsp;
   <a href="mailto:shivamy7318@gmail.com">Email me</a>
+  <br>
+  <a href="https://www.youtube.com/@Coderama"><strong>Coderama on YouTube</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/shivamyadav37">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://www.buymeacoffee.com/coderama">☕ Buy Me a Coffee</a>
 </p>
 
 <p>I've spent <strong>4+ years</strong> building and operating AWS and Kubernetes platforms. I automate releases, build security checks into delivery pipelines, and lead incident response for shipping platforms.</p>
