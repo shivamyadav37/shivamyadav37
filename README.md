@@ -13,13 +13,15 @@
 
 <img src="./assets/impact.svg" width="100%" alt="30–50 production deployments per week across a platform with 10+ AWS accounts, 35% lower mean time to detect incidents and 40% less alert noise">
 
-<h2>What I build</h2>
+<h2>Selected work</h2>
 
 <ul>
-  <li><strong>Zero-downtime releases.</strong> I use Argo CD to keep EKS clusters across regions in sync with Git, alongside GitLab CI and GitHub Actions.</li>
-  <li><strong>Faster incident detection.</strong> I brought metrics, dashboards, and logs together across regions with Prometheus, Grafana, and Loki.</li>
-  <li><strong>Secure infrastructure.</strong> I automated EKS provisioning with Terraform and Ansible, managed secrets with Vault, and added security checks to CI pipelines.</li>
+  <li><strong>Shipping platforms at Pitney Bowes.</strong> I lead incident response, from the first alert through stakeholder updates and the postmortem. I also own the GitLab pipelines behind 30–50 production releases each week.</li>
+  <li><strong>Object storage at Continental.</strong> I improved MinIO storage performance by 40% in I/O operations per second on a Rancher-managed Kubernetes platform with Longhorn storage.</li>
+  <li><strong>Identity infrastructure at Wipro.</strong> I cut downtime during Keycloak upgrades by 85%. My work there also included automating infrastructure across more than 100 environments.</li>
 </ul>
+
+<p><a href="https://shivamops.space/#work">Explore the projects</a> · <a href="https://shivamops.space/#experience">Work history</a> · <a href="https://shivamops.space/resume/Shivam_SRE.pdf">Résumé (PDF)</a></p>
 
 <h2>Tools I work with</h2>
 
@@ -35,7 +37,11 @@
 
 <ul>
   <li><strong>Certified Kubernetes Administrator (CKA)</strong></li>
-  <li><strong>AWS Certified</strong> Security – Specialty · Solutions Architect – Associate · Developer – Associate</li>
+  <li><strong>AWS Certified</strong> Security – Specialty · Solutions Architect – Associate · Developer – Associate · Cloud Practitioner</li>
   <li><strong>Google Cloud</strong> Associate Cloud Engineer</li>
   <li><strong>GitHub</strong> Foundations</li>
 </ul>
+
+<h2>Outside work</h2>
+
+<p>I run a homelab, tinker with electronics and IoT devices, and use a 3D printer to turn designs into things I can hold. <a href="https://shivamops.space/#hobby">More about my hobbies</a></p>
